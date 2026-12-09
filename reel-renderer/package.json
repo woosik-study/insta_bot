@@ -13,7 +13,7 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "@remotion/cli": "^4.0.545",
+    "@remotion/cli": "^4.0.549",
     "@remotion/google-fonts": "^4.0.545",
     "image-size": "^2.1.0",
     "react": "^19.3.1",
